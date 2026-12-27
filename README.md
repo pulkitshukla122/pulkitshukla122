@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pulkit Shukla</h1>
-<h3 align="center">Frontend Developer &amp; Cyber Security Enthusiast from Lucknow, Uttar Pradesh India</h3>
+<h3 align="center">Frontend Developer &amp; Cyber Security Enthusiast from Lucknow,Uttar Pradesh,India</h3>
 
 <p align="center">
   <a href="https://pulkit-portfolio-kknm.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2f81f7?style=for-the-badge" alt="Portfolio" /></a>
